@@ -1,1 +1,1 @@
-Talleres Pablo
+Esta es la informacion de mi taller
